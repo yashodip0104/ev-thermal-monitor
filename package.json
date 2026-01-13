@@ -1,0 +1,24 @@
+{
+  "name": "ev-thermal-monitor",
+  "version": "1.0.0",
+  "description": "Web interface for an EV thermal management system using Arduino, Node.js, and Socket.io.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "arduino",
+    "nodejs",
+    "socket.io",
+    "serialport",
+    "dht11"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "serialport": "^12.0.0",
+    "socket.io": "^4.7.5"
+  }
+}
+
