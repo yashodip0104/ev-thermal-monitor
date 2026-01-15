@@ -1,3 +1,5 @@
-node_modules/ 
-.vscode/ 
-.env 
+.vscode/
+node_modules/
+.arduinoIDE/
+.gitconfig
+.node_repl_history
